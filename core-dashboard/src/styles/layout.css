@@ -1,0 +1,58 @@
+.main-content {
+  width: 1112px;
+  height: 896px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  background-color: whitesmoke;
+}
+
+.grid {
+  width: 1090px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  align-items: center;
+  justify-content: center;
+  align-content: center;
+  justify-items: center;
+}
+
+.plus {
+  width: 320px;
+  height: 48px;
+}
+
+.card-container {
+  background-color: white;
+  height: 95vh;
+  width: 100%;
+  overflow-y: auto;
+}
+
+.plus-contianer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+}
+
+.icon {
+  position: relative;
+  z-index: 1;
+  left: 1%;
+}
+
+input {
+  position: relative;
+  left: -20%;
+  right: 0%;
+  width: 336px;
+  height: 48px;
+  padding: 12px;
+  border-radius: 30px;
+}
+
+input::placeholder {
+  padding: 20px;
+}

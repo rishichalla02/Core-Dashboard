@@ -1,0 +1,45 @@
+.card {
+  background: white;
+  border-radius: 20px;
+  padding: 24px;
+  text-align: center;
+  width: 248px;
+  height: 267px;
+}
+
+.profile-img {
+  width: 133px;
+  height: 133px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 16px;
+}
+
+.card h3 {
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+
+.badge {
+  background: transparent;
+  position: relative;
+  right: 0%;
+  left: -30%;
+  bottom: 0%;
+}
+
+.text {
+  position: relative;
+  bottom: 0%;
+  right: 10%;
+}
+
+.card p {
+  font-size: 14px;
+  color: #947550;
+}
+
+.dots {
+  width: 49px;
+  height: 10px;
+}

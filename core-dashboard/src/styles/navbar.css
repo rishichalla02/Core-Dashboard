@@ -1,0 +1,36 @@
+.navbar {
+  width: 1112px;
+  height: 80px;
+  background: white;
+  border-radius: 20px;
+  padding: 16px 16px 16px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 20px;
+  margin-bottom: 24px;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.mst {
+  width: 293px;
+  height: 50px;
+}
+
+.time {
+  border: 1px solid #d0d1d5;
+  padding: 10px;
+  border-radius: 30%;
+  font-size: 12px;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
